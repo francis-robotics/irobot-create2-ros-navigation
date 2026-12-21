@@ -10,7 +10,7 @@ This repository documents the development of a mobile robot navigation system ac
 
 The work covers robot localization using odometry, feedback-based motion control, trajectory and waypoint navigation, and reactive safety behaviour using bumper sensors.
 
-### Lab 1 — Odometry and Go-to-Pose Navigation
+### Lab 1 - Odometry and Go-to-Pose Navigation
 
 Implemented the foundational navigation functionality for the iRobot Create 2.
 
@@ -26,7 +26,7 @@ Key components:
 
 The application includes a square navigation trajectory with a side length of 1.2 metres.
 
-### Lab 2 — Trajectory and Waypoint Navigation
+### Lab 2 - Trajectory and Waypoint Navigation
 
 Extended the Lab 1 navigation framework to support trajectory following and navigation through multiple waypoints.
 
@@ -38,7 +38,7 @@ Key components:
 
 The supplied test configurations include circular trajectories and waypoint navigation scenarios.
 
-### Lab 3 — Bumper-Based Emergency Stop and Recovery
+### Lab 3 - Bumper-Based Emergency Stop and Recovery
 
 Extended the navigation system with contact detection and emergency-stop behaviour.
 
