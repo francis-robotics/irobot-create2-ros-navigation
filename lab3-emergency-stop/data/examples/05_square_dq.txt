@@ -1,0 +1,6 @@
+parameters.txt
+setpose 0 0 0
+goto1 1.2 0 1.570796327
+goto1 1.2 1.2 3.141592654
+goto1 0 1.2 -1.570796327
+goto1 0 0 0
